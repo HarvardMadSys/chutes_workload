@@ -27,6 +27,8 @@ We analyze one year of production traffic from
 anonymized user identifiers, serving instances, token counts, latency,
 time-to-first-token (TTFT), and prefix-cache reuse.
 
+The data is also available on [Huggingface](https://huggingface.co/datasets/harvardMadsys/chutes_metadata)
+
 The repository includes:
 
 - the released production trace;
